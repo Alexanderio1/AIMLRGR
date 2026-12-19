@@ -2,6 +2,7 @@
 :- use_module('../src/expert').
 :- use_module('../src/knowledge').
 :- use_module('../src/cli').
+:- use_module('../data/export').
 :- use_module(library(plunit)).
 :- use_module(library(csv)).
 :- use_module(library(lists)).
@@ -70,10 +71,20 @@ test(only_math) :-
 
 :- begin_tests(knowledge).
 
-test(source_and_facts_agree) :-
+data_path(Name, File) :-
     source_file(csv_codes(_,_), Path),
     file_directory_name(Path, Dir),
-    directory_file_path(Dir, '../data/onet.csv', File),
+    directory_file_path(Dir, '../data', Data),
+    directory_file_path(Data, Name, File).
+
+test(export_matches_knowledge) :-
+    data_path('profiles.csv', File),
+    csv_read_file(File, Rows, [encoding(utf8)]),
+    profile_rows(Expected),
+    assertion(Rows == Expected).
+
+test(source_and_facts_agree) :-
+    data_path('onet.csv', File),
     csv_read_file(File, [_Header|Rows], [convert(false)]),
     maplist(csv_codes, Rows, Codes),
     findall(Code, career(Code, _), Facts),
