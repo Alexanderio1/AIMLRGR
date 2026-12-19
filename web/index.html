@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вектор · Выбор профессии</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.3c-1 .9-2 1-2 2.2m0 3h.01"/></symbol>
+    <symbol id="restart" viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 9a9 9 0 1 1 1 8"/></symbol>
+    <symbol id="edit" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5-12 12-6 1Zm9-9 5 5"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></symbol>
+    <symbol id="lamp" viewBox="0 0 24 24"><path d="M10 21h4m-5-4h6c0-4 4-4 4-8a7 7 0 1 0-14 0c0 4 4 4 4 8Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#survey"><img width="37" height="37" src="logo.svg" alt="">Вектор</a>
+      <nav aria-label="Разделы">
+        <a id="survey-link" href="#survey">Подбор профессии</a>
+        <a id="catalog-link" href="#catalog">Каталог<span id="count"></span></a>
+      </nav>
+      <button id="help" class="plain"><svg class="icon"><use href="#info"/></svg>Как это работает</button>
+    </div>
+  </header>
+  <main id="app" class="wrap">
+    <noscript>Включите JavaScript для опроса или запустите main.pl в консоли.</noscript>
+  </main>
+  <dialog id="about" aria-labelledby="about-title">
+    <form method="dialog"><button class="plain" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button></form>
+    <h2 id="about-title">Как работает подбор</h2>
+    <p>«Вектор» — учебная экспертная система на Prolog. Она использует четыре ответа и пять правил. У каждого результата можно открыть цепочку вывода.</p>
+    <ol>
+      <li>Выбираем все самые сильные интересы с оценкой выше нуля.</li>
+      <li>Находим направление по их сочетанию. Без выраженных интересов можем предложить пробу работы с данными, если математика выше базовой.</li>
+      <li>Проверяем интересы для каждой профессии. Если хотя бы один из необходимых интересов равен нулю или нет совпадений с ведущими, вариант отсеивается.</li>
+      <li>Сопоставляем математическую подготовку с уровнем задачи по шкале от 0 до 2.</li>
+      <li>Сначала показываем точное сочетание, затем расширенное и частичное. При равном совпадении выбираем ближайшую доступную математическую нагрузку. Равноценные варианты показываем вместе.</li>
+    </ol>
+    <p>Профессии взяты из <a href="https://www.onetcenter.org/dictionary/29.2/excel/occupation_data.html" target="_blank" rel="noopener">O*NET 29.2</a> (USDOL/ETA, CC BY 4.0). Названия и задачи адаптированы. Уровни и правила заданы для учебного проекта. Подбор помогает выбрать занятие для пробы, но не оценивает профессиональную пригодность.</p>
+    <p>Ответы используются только во время опроса. После перезагрузки страницы они исчезнут.</p>
+  </dialog>
+</body>
+</html>

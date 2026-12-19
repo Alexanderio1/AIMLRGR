@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 288" fill="none">
+  <ellipse cx="189" cy="148" rx="164" ry="100" transform="rotate(-22 189 148)" stroke="#e8af76" stroke-dasharray="5 6" stroke-width="1.6"/>
+  <ellipse cx="181" cy="250" rx="109" ry="13" fill="#f4d9bb"/>
+  <g stroke="#683948" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#e99145" d="M281 120c5 55-61 44-81 67-19 22 26 42-4 60-37 23-118 2-134-52-20-68 43-142 123-149 40-3 93 20 96 74Z"/>
+    <path fill="#ffcb7a" fill-rule="evenodd" d="M277 112c6 53-66 41-81 66-16 26 28 44-5 61-38 20-115-1-130-54-20-68 43-142 123-149 40-3 89 19 93 76Zm-116 84c-18 7-11 33 9 26 18-6 9-33-9-26Z"/>
+    <path d="M73 182c-8-32 8-67 27-89m15-13 9-7" stroke="#fff2c6" stroke-width="5"/>
+    <path fill="#52d6bd" d="M97 200c-12-13-9-31 4-32 12-1 26 10 27 25 1 18-20 19-31 7Z"/>
+    <path fill="#6884ff" d="M98 132c4-18 18-32 33-25 16 8 14 28-1 40-13 11-37 5-32-15Z"/>
+    <path fill="#ff735d" d="M161 69c16-10 37-6 40 8 4 16-15 27-34 26-22-1-24-23-6-34Z"/>
+    <path fill="#fff8dc" d="M220 81c14-8 35 4 36 20 1 18-29 19-40 6-8-10-6-20 4-26Z"/>
+    <path d="M107 131q3-10 12-14m42-36q6-7 17-7m-76 108 3 5" stroke="white" stroke-width="4"/>
+    <g transform="rotate(36 252 148)">
+      <path fill="#f77d42" d="M242 150q-1-109 11-139 2-8 6 0 10 39 6 139Z"/>
+      <path stroke="#ffc88c" stroke-width="4" d="m250 99 2-39m1-11 1-8"/>
+      <path fill="#c6d7ff" d="M241 139h26l6 57h-38Z"/>
+      <path d="M242 151h25m-30 33h34"/>
+      <path d="M245 159l-2 17" stroke="#fff" stroke-width="5"/>
+      <path fill="#795152" d="M236 196h36c22 34-11 66-55 73 23-22 0-47 19-73Z"/>
+      <path fill="#fa6655" d="M217 269c21-20 2-40 15-64 3 17 13 5 18 16s15 14 22-2c0 25-27 46-55 50Z"/>
+      <path d="M236 250q8-8 5-18" stroke="#ffdccc" stroke-width="4"/>
+    </g>
+    <path d="M48 54q12 18 12 23a12 12 0 0 1-24 0q0-7 12-23Z" fill="#fc755e"/>
+    <circle cx="288" cy="185" r="7" fill="#6c8eff"/>
+  </g>
+  <path fill="#ef7c25" d="M100 24q2 12 13 13-11 1-13 13-1-12-13-13 12-1 13-13M300 207q2 12 13 13-11 1-13 13-1-12-13-13 12-1 13-13"/>
+  <circle cx="324" cy="121" r="5" fill="#eb8250"/>
+  <circle cx="240" cy="25" r="4" fill="#ec9949"/>
+</svg>
